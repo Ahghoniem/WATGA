@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>مترجم العربية–الألمانية</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+  <!-- الهيدر -->
+  <header class="site-header">
+    <span class="label">Arabic · Deutsch · عربي</span>
+    <h1>مترجم <span>العربية</span> – الألمانية</h1>
+    <p>اكتب كلمة أو جملة بالعربية أو بالألمانية</p>
+  </header>
+
+  <!-- بطاقة المترجم -->
+  <div class="container">
+    <div class="translation-box">
+
+      <div class="textarea-wrapper">
+        <label class="textarea-label" for="sourceText">النص الأصلي · Originaltext</label>
+        <textarea id="sourceText" class="input-text"
+          placeholder="اكتب هنا… مثال: مرحبا / Hallo"></textarea>
+      </div>
+
+      <div class="divider">↕</div>
+
+      <button id="translateButton" class="translate-button">
+        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none"
+             stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round">
+          <path d="M5 12h14M12 5l7 7-7 7"/>
+        </svg>
+        ترجمة · Übersetzen
+      </button>
+
+      <div class="textarea-wrapper">
+        <label class="textarea-label" for="translatedText">الترجمة · Übersetzung</label>
+        <textarea id="translatedText" class="input-text"
+          placeholder="ستظهر الترجمة هنا…" readonly></textarea>
+      </div>
+
+    </div>
+  </div>
+
+  <!-- بطاقة المطور - شخص واحد -->
+  <div class="credits">
+    <div class="solo-card">
+      <div class="solo-avatar">WA</div>
+      <div class="solo-info">
+        <p class="solo-name">Waad Abdullah </p>
+        <p class="solo-id">ID: 92310240</p>
+        <span class="solo-role">Arabic · Deutsch Translator</span>
+      </div>
+    </div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+
+</html>
